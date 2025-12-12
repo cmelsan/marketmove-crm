@@ -33,7 +33,7 @@ MarketMove CRM es una solución empresarial moderna construida con **Flutter** y
 ```
 ✅ Login/Registro con Supabase Auth
 ✅ Autenticación con Google OAuth 2.0
-✅ Sistema de 4 Roles (Superadmin, Owner, Gerente, Empleado)
+✅ Sistema de 3 Roles (Superadmin, Owner, Empleado)
 ✅ Control granular de permisos (18+ permisos)
 ✅ Row Level Security (RLS) en todas las tablas
 ✅ Auditoría automática de todas las acciones
@@ -291,9 +291,8 @@ lib/
 
 | Rol | Crear | Leer | Editar | Eliminar | Reportes | Admin | Función |
 |-----|:-----:|:----:|:------:|:--------:|:--------:|:-----:|---------|
-| **Superadmin** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Control total |
-| **Owner** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Gerente de empresa |
-| **Gerente** | ✅ | ✅ | ⚠️ | ❌ | ✅ | ❌ | Gestión de área |
+| **Superadmin** | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | Control total del sistema |
+| **Owner** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | Administrador de empresa |
 | **Empleado** | ⚠️ | ✅ | ⚠️ | ❌ | ❌ | ❌ | Vendedor/Staff |
 
 ### Row Level Security (RLS) - Base de Datos
@@ -386,10 +385,9 @@ https://pigjazqghcgrfpayhsgw.supabase.co
 
 | Email | Contraseña | Rol |
 |-------|-----------|-----|
-| `superadmin@marketmove.com` | `Admin123!` | Superadmin |
-| `owner@marketmove.com` | `Owner123!` | Owner |
-| `gerente@marketmove.com` | `Gerente123!` | Gerente |
-| `empleado@marketmove.com` | `Empleado123!` | Empleado |
+| `superadmin@marketmove.com` | `Admin123!` | Superadmin (Control total) |
+| `owner@marketmove.com` | `Owner123!` | Owner (Administrador de empresa) |
+| `empleado@marketmove.com` | `Empleado123!` | Empleado (Vendedor/Staff) |
 
 ### También puedes registrarte nuevamente con:
 - Email personalizado
