@@ -1,0 +1,191 @@
+PROJECT_INFO.txt
+
+================================================================================
+                   PROYECTO FLUTTER: MARKETMOVE APP
+================================================================================
+
+Fecha de Creación: Diciembre 3, 2025
+Ubicación: C:\Users\mella\Desktop\CRM-DesarroloInterfaces\marketmove_app
+
+================================================================================
+                         RESUMEN DEL PROYECTO
+================================================================================
+
+MarketMove es una aplicación Flutter profesional diseñada para la gestión 
+integral de negocios, permitiendo:
+
+✓ Autenticación de usuarios
+✓ Registro y gestión de ventas
+✓ Control y análisis de gastos
+✓ Gestión de inventario de productos
+✓ Dashboard con resúmenes y reportes
+
+================================================================================
+                      ESTRUCTURA DEL PROYECTO
+================================================================================
+
+📦 marketmove_app/
+│
+├── 📁 lib/
+│   ├── main.dart (Punto de entrada actualizado con UI profesional)
+│   └── 📁 src/
+│       ├── 📁 features/ (Módulos independientes)
+│       │   ├── 📁 auth/ (Autenticación)
+│       │   ├── 📁 ventas/ (Gestión de ventas)
+│       │   ├── 📁 gastos/ (Control de gastos)
+│       │   ├── 📁 productos/ (Inventario)
+│       │   └── 📁 resumen/ (Dashboard y reportes)
+│       │
+│       └── 📁 shared/ (Componentes reutilizables)
+│           ├── 📁 widgets/
+│           │   ├── app_button.dart (Botón personalizado)
+│           │   └── widgets.dart (Exports)
+│           ├── 📁 models/
+│           │   ├── user.dart (Modelo de usuario)
+│           │   └── models.dart (Exports)
+│           ├── 📁 services/
+│           │   ├── api_service.dart (Servicio HTTP)
+│           │   └── services.dart (Exports)
+│           └── 📁 providers/
+│               └── providers.dart (State management)
+│
+├── 📁 assets/
+│   ├── 📁 images/ (Imágenes de la aplicación)
+│   └── 📁 icons/ (Iconos personalizados)
+│
+├── 📁 android/ (Configuración Android)
+├── 📁 ios/ (Configuración iOS)
+├── 📁 web/ (Configuración Web)
+├── 📁 windows/ (Configuración Windows)
+├── 📁 linux/ (Configuración Linux)
+├── 📁 macos/ (Configuración macOS)
+│
+├── pubspec.yaml (Dependencias y assets configurados)
+├── analysis_options.yaml (Análisis de código)
+├── README.md (Documentación general del proyecto)
+├── DESARROLLO.md (Guía para desarrolladores)
+└── validate_structure.sh (Script de validación)
+
+================================================================================
+                        ARCHIVOS CREADOS
+================================================================================
+
+Core Files:
+  ✅ lib/main.dart - Actualizado con UI profesional de MarketMove
+  ✅ pubspec.yaml - Configurado con assets
+
+Feature Files (5 módulos):
+  ✅ lib/src/features/auth/auth_feature.dart
+  ✅ lib/src/features/ventas/ventas_feature.dart
+  ✅ lib/src/features/gastos/gastos_feature.dart
+  ✅ lib/src/features/productos/productos_feature.dart
+  ✅ lib/src/features/resumen/resumen_feature.dart
+
+Shared Components:
+  ✅ lib/src/shared/widgets/app_button.dart
+  ✅ lib/src/shared/widgets/widgets.dart
+  ✅ lib/src/shared/models/user.dart
+  ✅ lib/src/shared/models/models.dart
+  ✅ lib/src/shared/services/api_service.dart
+  ✅ lib/src/shared/services/services.dart
+  ✅ lib/src/shared/providers/providers.dart
+
+Documentation:
+  ✅ README.md - Documentación del proyecto
+  ✅ DESARROLLO.md - Guía de desarrollo
+  ✅ validate_structure.sh - Script de validación
+
+Directory Placeholders:
+  ✅ .gitkeep creados en todas las carpetas para mantener la estructura en git
+
+================================================================================
+                      PRÓXIMOS PASOS
+================================================================================
+
+1. INSTALAR DEPENDENCIAS
+   $ cd marketmove_app
+   $ flutter pub get
+
+2. EJECUTAR LA APLICACIÓN
+   $ flutter run
+
+3. AGREGAR NUEVAS DEPENDENCIAS (Recomendadas)
+   $ flutter pub add riverpod flutter_riverpod  (State Management)
+   $ flutter pub add dio                         (HTTP Client)
+   $ flutter pub add go_router                   (Navigation)
+   $ flutter pub add hive hive_flutter           (Local Database)
+
+4. COMENZAR DESARROLLO
+   - Lee DESARROLLO.md para entender la arquitectura
+   - Sigue el patrón de features para nuevos módulos
+   - Usa los widgets compartidos de lib/src/shared/
+
+================================================================================
+                      RECURSOS IMPORTANTES
+================================================================================
+
+Documentación:
+  • README.md - Descripción general y estructura
+  • DESARROLLO.md - Guía detallada para desarrolladores
+  • Official Flutter Docs: https://docs.flutter.dev/
+
+Recomendaciones:
+  • Mantén cada feature independiente
+  • Reutiliza componentes desde shared/
+  • Sigue las convenciones de nombres (snake_case)
+  • Usa archivos de barril (exports) para limpiar imports
+
+Paquetes Sugeridos:
+  • Riverpod/GetX - State Management
+  • Dio - HTTP Client mejorado
+  • Go Router - Navegación
+  • Hive - Base de datos local
+  • Freezed - Generación de código
+  • JSON Serializable - Serialización
+
+================================================================================
+                        ARQUITECTURA
+================================================================================
+
+El proyecto utiliza Clean Architecture con separación por Features (MVVM-like):
+
+FEATURES PATTERN:
+  Pages      → Widgets que representan pantallas
+  ├ Services → Lógica de negocio
+  ├ Repositories → Capa de acceso a datos
+  ├ Models → Estructuras de datos
+  └ Widgets → Componentes específicos del feature
+
+SHARED LAYER:
+  ├ Widgets → Componentes reutilizables globales
+  ├ Models → Estructuras compartidas (User, etc.)
+  ├ Services → Servicios globales (API, DB)
+  └ Providers → State management providers
+
+Ventajas:
+  ✓ Escalabilidad
+  ✓ Reutilización de código
+  ✓ Fácil testing
+  ✓ Separación de responsabilidades
+  ✓ Fácil mantenimiento
+
+================================================================================
+                      CONFIGURACIÓN COMPLETADA
+================================================================================
+
+✅ Estructura de carpetas profesional creada
+✅ Archivos base implementados
+✅ Documentación completa incluida
+✅ Assets configurados en pubspec.yaml
+✅ Ejemplos de code patterns incluidos
+✅ Listo para comenzar desarrollo
+
+================================================================================
+
+¡Proyecto MarketMove configurado y listo para usar!
+
+Para más información consulta:
+  • README.md - Visión general del proyecto
+  • DESARROLLO.md - Guía de desarrollo paso a paso
+
+================================================================================
